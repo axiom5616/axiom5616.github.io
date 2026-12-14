@@ -1,0 +1,835 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>883直播体育在线直播在线看_体育赛事高清直播平台_在线看球赛免费观赛</title>
+<meta name="description" content="883直播体育在线直播在线看，提供足球、篮球、网球等热门体育赛事高清在线直播，支持多端流畅观看，打造清晰稳定的在线看球赛体验。">
+<meta name="keywords" content="883直播,体育在线直播,在线看,体育赛事直播,高清直播">
+<meta name="author" content="883直播">
+<meta property="og:title" content="883直播体育在线直播在线看_体育赛事高清直播平台">
+<meta property="og:description" content="883直播体育在线直播在线看，足球篮球网球赛事高清在线直播，多端流畅观看，清晰稳定在线看球赛。">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%230f4c81'/><text x='50' y='68' font-size='52' text-anchor='middle' fill='%23ffd166' font-family='sans-serif' font-weight='bold'>8</text></svg>">
+<style>
+:root{
+  --brand:#0f4c81;
+  --brand-2:#1769aa;
+  --accent:#f2a72c;
+  --accent-soft:#fdeac4;
+  --ink:#152538;
+  --ink-2:#43586e;
+  --line:#dbe4ee;
+  --bg:#f4f7fb;
+  --card:#ffffff;
+  --ok:#1f8a70;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(15,76,129,.10);
+  --max:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-2);text-decoration:none}
+a:hover,a:focus-visible{color:var(--accent);outline:none}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em}
+h1{font-size:clamp(1.5rem,4vw,2.4rem)}
+h2{font-size:clamp(1.3rem,2.6vw,1.85rem)}
+h3{font-size:clamp(1.05rem,1.8vw,1.25rem)}
+p{margin:0 0 1em}
+.wrap{width:min(var(--max),92vw);margin-inline:auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6em 1em;z-index:99}
+.skip:focus{left:8px;top:8px}
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0;flex-wrap:wrap}
+.logo{
+  font-size:1.35rem;font-weight:800;letter-spacing:.5px;
+  color:var(--brand);display:flex;align-items:center;gap:.45rem;
+}
+.logo .dot{
+  width:12px;height:12px;border-radius:50%;
+  background:var(--accent);box-shadow:0 0 0 4px rgba(242,167,44,.22);
+  display:inline-block;
+}
+.nav-toggle{
+  margin-left:auto;display:none;
+  background:var(--brand);color:#fff;border:0;border-radius:10px;
+  padding:.5rem .8rem;font-size:.95rem;cursor:pointer;
+}
+.nav-toggle:focus-visible{outline:3px solid var(--accent)}
+nav.main-nav{margin-left:auto}
+nav.main-nav ul{display:flex;gap:.2rem;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+nav.main-nav a{
+  display:block;padding:.45rem .8rem;border-radius:999px;font-size:.95rem;
+  color:var(--ink-2);font-weight:600;
+}
+nav.main-nav a:hover,nav.main-nav a:focus-visible{background:var(--accent-soft);color:var(--brand)}
+.search-box{display:flex;gap:.4rem;align-items:center}
+.search-box input{
+  border:1px solid var(--line);border-radius:999px;padding:.45rem .9rem;
+  font-size:.9rem;width:170px;background:#fff;color:var(--ink);
+}
+.search-box input:focus-visible{outline:2px solid var(--brand-2)}
+.search-box button{
+  border:0;border-radius:999px;background:var(--accent);color:#3a2a00;
+  font-weight:700;padding:.45rem 1rem;cursor:pointer;font-size:.9rem;
+}
+.search-box button:hover{background:#ffb93f}
+/* hero */
+.hero{
+  background:
+    radial-gradient(1200px 420px at 15% -10%,rgba(23,105,170,.35),transparent 60%),
+    radial-gradient(900px 420px at 88% 0%,rgba(242,167,44,.30),transparent 62%),
+    linear-gradient(160deg,#0d3f6d 0%,#0f4c81 45%,#123f63 100%);
+  color:#eaf3fb;padding:3.4rem 0 3rem;
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;align-items:center}
+.hero h1{color:#fff;margin-bottom:.5rem}
+.hero .kicker{
+  display:inline-block;background:rgba(242,167,44,.18);border:1px solid rgba(242,167,44,.55);
+  color:#ffd88a;border-radius:999px;padding:.2rem .85rem;font-size:.85rem;font-weight:600;
+  letter-spacing:.5px;margin-bottom:1rem;
+}
+.hero p.lead{color:#d3e5f5;font-size:1.02rem;max-width:34em}
+.hero-cta{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.4rem}
+.btn{
+  display:inline-block;border-radius:999px;padding:.7rem 1.5rem;font-weight:700;
+  border:2px solid transparent;cursor:pointer;font-size:.98rem;transition:transform .18s ease,background .18s ease,color .18s ease;
+}
+.btn-primary{background:var(--accent);color:#3a2a00}
+.btn-primary:hover{background:#ffbc4f;color:#2b1f00;transform:translateY(-2px)}
+.btn-ghost{border-color:rgba(255,255,255,.55);color:#fff;background:transparent}
+.btn-ghost:hover{background:rgba(255,255,255,.12);color:#fff;transform:translateY(-2px)}
+.hero-art{border-radius:22px;overflow:hidden;box-shadow:0 20px 45px rgba(0,0,0,.35);border:1px solid rgba(255,255,255,.18)}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;margin-top:1.6rem;max-width:30rem}
+.hero-stats div{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);border-radius:12px;padding:.7rem .8rem}
+.hero-stats strong{display:block;font-size:1.2rem;color:#ffd88a}
+.hero-stats span{font-size:.8rem;color:#c6dbef}
+/* sections */
+section{padding:3rem 0}
+.section-head{max-width:46rem;margin-bottom:1.6rem}
+.section-head .eyebrow{color:var(--brand-2);font-weight:700;font-size:.85rem;letter-spacing:.12em;text-transform:uppercase}
+.section-head h2{color:var(--brand)}
+.section-head p{color:var(--ink-2)}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column;
+  transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+}
+.card:hover{transform:translateY(-5px);box-shadow:0 16px 36px rgba(15,76,129,.18);border-color:#bfd4e8}
+.card figure{margin:0;position:relative;aspect-ratio:16/9;background:#dfe9f3;overflow:hidden}
+.card figure img{width:100%;height:100%;object-fit:cover;transition:transform .35s ease}
+.card:hover figure img{transform:scale(1.05)}
+.card .tag{
+  position:absolute;left:.7rem;top:.7rem;background:rgba(13,63,109,.88);color:#fff;
+  font-size:.74rem;padding:.15rem .6rem;border-radius:999px;font-weight:600;
+}
+.card .body{padding:1rem 1.1rem 1.2rem;display:flex;flex-direction:column;flex:1}
+.card h3{margin-bottom:.35rem;color:var(--ink)}
+.card h3 a{color:var(--ink)}
+.card h3 a:hover{color:var(--brand-2)}
+.card p{color:var(--ink-2);font-size:.93rem;margin-bottom:.9rem}
+.card .meta{display:flex;justify-content:space-between;align-items:center;margin-top:auto;font-size:.82rem;color:#6b819a}
+.chip-row{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1.4rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:.35rem .95rem;font-size:.88rem;font-weight:600;cursor:pointer;transition:all .18s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand-2)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+/* feature band */
+.band{background:linear-gradient(180deg,#ffffff,#eef4fa)}
+.features{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem}
+.feature{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:1.2rem 1.1rem;
+  transition:transform .2s,border-color .2s;
+}
+.feature:hover{transform:translateY(-4px);border-color:#b6cfe6}
+.feature .ico{
+  width:42px;height:42px;border-radius:12px;background:var(--accent-soft);
+  display:grid;place-items:center;font-size:1.2rem;margin-bottom:.7rem;
+}
+.feature h3{margin-bottom:.3rem;font-size:1.02rem;color:var(--brand)}
+.feature p{font-size:.9rem;color:var(--ink-2);margin:0}
+/* split */
+.split{display:grid;grid-template-columns:1.05fr .95fr;gap:2rem;align-items:center}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow);border:1px solid var(--line)}
+.checklist{list-style:none;padding:0;margin:0 0 1.2rem}
+.checklist li{position:relative;padding-left:1.7rem;margin-bottom:.6rem;color:var(--ink-2)}
+.checklist li::before{
+  content:"✓";position:absolute;left:0;top:.05rem;color:var(--ok);font-weight:800;
+}
+/* schedule table */
+.table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:14px;background:#fff;box-shadow:var(--shadow)}
+table{border-collapse:collapse;width:100%;min-width:620px;font-size:.93rem}
+th,td{padding:.8rem 1rem;text-align:left;border-bottom:1px solid var(--line)}
+th{background:#eaf2fa;color:var(--brand);font-weight:700;white-space:nowrap}
+tbody tr:hover{background:#f7fbff}
+tbody tr:last-child td{border-bottom:0}
+.live-dot{display:inline-block;width:8px;height:8px;border-radius:50%;background:#e0483c;margin-right:.4rem;animation:pulse 1.6s infinite}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.35}}
+/* faq */
+.faq{max-width:56rem}
+.faq-item{border:1px solid var(--line);border-radius:12px;background:#fff;margin-bottom:.7rem;overflow:hidden}
+.faq-item button{
+  width:100%;text-align:left;background:none;border:0;padding:.95rem 1.1rem;
+  font-size:1rem;font-weight:700;color:var(--ink);display:flex;justify-content:space-between;
+  gap:1rem;cursor:pointer;font-family:inherit;
+}
+.faq-item button:hover{color:var(--brand-2)}
+.faq-item button:focus-visible{outline:2px solid var(--brand-2);outline-offset:-2px}
+.faq-item .icon{color:var(--accent);font-weight:800;transition:transform .2s}
+.faq-item[open] .icon{transform:rotate(45deg)}
+.faq-item .ans{padding:0 1.1rem 1rem;color:var(--ink-2);font-size:.94rem}
+/* toolbar actions */
+.toolbar{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:1rem}
+.act{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.5rem 1rem;
+  font-size:.9rem;font-weight:600;color:var(--ink-2);cursor:pointer;display:inline-flex;
+  align-items:center;gap:.4rem;transition:all .18s;font-family:inherit;
+}
+.act:hover{border-color:var(--brand-2);color:var(--brand-2);transform:translateY(-1px)}
+.act[aria-pressed="true"]{background:var(--accent-soft);border-color:var(--accent);color:#6b4703}
+.act:focus-visible{outline:2px solid var(--brand-2);outline-offset:2px}
+/* footer */
+footer.site-footer{background:#0d2c47;color:#c6d8e8;padding:2.6rem 0 1.4rem;margin-top:2rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr .9fr .9fr 1.1fr;gap:1.6rem}
+footer h3{color:#fff;font-size:1rem;margin-bottom:.7rem}
+footer ul{list-style:none;padding:0;margin:0}
+footer li{margin-bottom:.45rem;font-size:.9rem}
+footer a{color:#c6d8e8}
+footer a:hover{color:var(--accent)}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;font-size:.83rem;color:#9db6cc;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+/* toast & modal & backtop */
+#toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);
+  background:#0d2c47;color:#fff;padding:.7rem 1.4rem;border-radius:999px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:all .28s;z-index:200;
+  box-shadow:0 8px 24px rgba(0,0,0,.28);max-width:80vw;text-align:center;
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(9,26,42,.55);display:none;
+  align-items:center;justify-content:center;z-index:210;padding:1rem;
+}
+.modal-mask.open{display:flex}
+.modal{
+  background:#fff;border-radius:16px;max-width:440px;width:100%;padding:1.6rem;
+  box-shadow:0 30px 60px rgba(0,0,0,.3);
+}
+.modal h3{color:var(--brand);margin-bottom:.4rem}
+.modal p{color:var(--ink-2);font-size:.93rem}
+.modal .close-modal{
+  width:100%;margin-top:.8rem;border:0;border-radius:10px;background:var(--brand);
+  color:#fff;padding:.6rem;font-weight:700;cursor:pointer;font-family:inherit;
+}
+#backtop{
+  position:fixed;right:18px;bottom:22px;width:46px;height:46px;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.15rem;cursor:pointer;
+  opacity:0;pointer-events:none;transition:all .25s;z-index:120;box-shadow:0 8px 20px rgba(15,76,129,.4);
+}
+#backtop.show{opacity:1;pointer-events:auto}
+#backtop:hover{background:var(--brand-2)}
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .hero-art{order:-1}
+  .cards{grid-template-columns:repeat(2,1fr)}
+  .features{grid-template-columns:repeat(2,1fr)}
+  .split{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  body{font-size:15px}
+  .nav-toggle{display:inline-block}
+  nav.main-nav{
+    display:none;width:100%;order:3;margin-left:0;
+    border-top:1px solid var(--line);padding-top:.6rem;
+  }
+  nav.main-nav.open{display:block}
+  nav.main-nav ul{flex-direction:column;gap:0}
+  nav.main-nav a{padding:.6rem .4rem;border-radius:8px}
+  .search-box{order:2;width:100%}
+  .search-box input{flex:1;width:auto}
+  .search-box button{flex:0 0 auto}
+  .cards{grid-template-columns:1fr}
+  .features{grid-template-columns:1fr 1fr}
+  section{padding:2.2rem 0}
+  .hero{padding:2.2rem 0}
+  .footer-grid{grid-template-columns:1fr}
+  .hero-stats{grid-template-columns:1fr 1fr;max-width:none}
+}
+@media (max-width:420px){
+  .features{grid-template-columns:1fr}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <div class="logo"><span class="dot" aria-hidden="true"></span>883直播</div>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#hot">热门赛事</a></li>
+        <li><a href="#features">直播优势</a></li>
+        <li><a href="#guide">观看指南</a></li>
+        <li><a href="#schedule">赛程速览</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+    <form class="search-box" id="searchForm" role="search" aria-label="站内赛事搜索">
+      <input type="search" id="searchInput" placeholder="搜索赛事，如 篮球" aria-label="搜索赛事">
+      <button type="submit">搜索</button>
+    </form>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="kicker">体育在线直播 · 高清在线看</span>
+        <h1 id="heroTitle">883直播体育在线直播在线看</h1>
+        <p class="lead">聚合足球、篮球、网球等热门赛事的体育在线直播入口，以清晰的画质与稳定线路支持在线看球赛。883直播专注体育在线直播场景，让每一场比赛都更容易被找到、被观看、被讨论。</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#hot">查看热门赛事</a>
+          <a class="btn btn-ghost" href="#guide">了解观看方式</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>60+</strong><span>赛事信号</span></div>
+          <div><strong>1080P</strong><span>高清画质</span></div>
+          <div><strong>多端</strong><span>随时在线看</span></div>
+        </div>
+      </div>
+      <div class="hero-art">
+        <img src="https://images.unsplash.com/photo-1461896836934-ffe607ba8211?auto=format&fit=crop&w=1000&q=70" alt="883直播体育在线直播赛场上运动员冲刺瞬间" loading="eager" width="1000" height="667">
+      </div>
+    </div>
+  </section>
+
+  <section id="hot" aria-labelledby="hotTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="eyebrow">TODAY'S PICKS</div>
+        <h2 id="hotTitle">热门体育在线直播推荐</h2>
+        <p>聚焦近期关注度较高的体育赛事，覆盖足球、篮球、网球等主流项目。以下栏目围绕体育在线直播整理，点击标签可快速筛选感兴趣的赛事类型，也可以直接使用顶部搜索框查找。</p>
+      </div>
+
+      <div class="chip-row" id="chipRow" role="group" aria-label="赛事标签筛选">
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="足球" aria-pressed="false">足球</button>
+        <button class="chip" data-filter="篮球" aria-pressed="false">篮球</button>
+        <button class="chip" data-filter="网球" aria-pressed="false">网球</button>
+        <button class="chip" data-filter="综合" aria-pressed="false">综合</button>
+      </div>
+
+      <div class="cards" id="cardGrid">
+        <article class="card" data-tag="足球">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1522778119026-d647f0596c20?auto=format&fit=crop&w=800&q=70" alt="883直播足球体育在线直播绿茵场全景" loading="lazy" width="800" height="450">
+            <span class="tag">足球</span>
+          </figure>
+          <div class="body">
+            <h3><a href="#schedule">城市足球联赛焦点战</a></h3>
+            <p>中场推进与边路传中的较量，是本周体育在线直播中话题度较高的一场对决，适合喜欢战术博弈的观众在线看。</p>
+            <div class="meta"><span>19:35 开赛</span><span>高清线路</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="篮球">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1546519638-68e109498ffc?auto=format&fit=crop&w=800&q=70" alt="883直播篮球体育在线直播球员投篮动作" loading="lazy" width="800" height="450">
+            <span class="tag">篮球</span>
+          </figure>
+          <div class="body">
+            <h3><a href="#schedule">职业篮球常规赛对决</a></h3>
+            <p>外线手感与内线篮板同样关键，篮球爱好者可通过体育在线直播关注末节走势，感受比分交替上升的紧张气氛。</p>
+            <div class="meta"><span>20:00 开赛</span><span>多机位</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="网球">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1595435934249-5df7ed86e1c0?auto=format&fit=crop&w=800&q=70" alt="883直播网球体育在线直播球场发球视角" loading="lazy" width="800" height="450">
+            <span class="tag">网球</span>
+          </figure>
+          <div class="body">
+            <h3><a href="#schedule">硬地网球巡回赛</a></h3>
+            <p>发球局稳定性与底线相持能力决定比赛走向，在线看网球直播时，可留意关键分上的落点变化与跑动线路。</p>
+            <div class="meta"><span>16:30 开赛</span><span>稳定线路</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="综合">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1552674605-db6ffd4facb5?auto=format&fit=crop&w=800&q=70" alt="883直播综合体育在线直播田径赛道场景" loading="lazy" width="800" height="450">
+            <span class="tag">综合</span>
+          </figure>
+          <div class="body">
+            <h3><a href="#schedule">田径达标赛直播速览</a></h3>
+            <p>短跑与中长跑项目轮番登场，综合体育在线直播让观众在同一入口看到多个项目的精彩瞬间与赛后成绩。</p>
+            <div class="meta"><span>15:00 开赛</span><span>赛事回顾</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="足球">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1508098682722-e99c43a406b2?auto=format&fit=crop&w=800&q=70" alt="883直播足球体育在线直播球迷看台助威" loading="lazy" width="800" height="450">
+            <span class="tag">足球</span>
+          </figure>
+          <div class="body">
+            <h3><a href="#schedule">杯赛淘汰轮次解读</a></h3>
+            <p>淘汰赛阶段更考验防守组织与定位球质量，883直播整理赛前信息，帮助观众在线看时读懂双方阵型变化。</p>
+            <div class="meta"><span>21:00 开赛</span><span>赛前解析</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="篮球">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1519861531473-9200262188bf?auto=format&fit=crop&w=800&q=70" alt="883直播篮球体育在线直播球场灯光与观众席" loading="lazy" width="800" height="450">
+            <span class="tag">篮球</span>
+          </figure>
+          <div class="body">
+            <h3><a href="#schedule">青年篮球邀请赛</a></h3>
+            <p>年轻球员的冲击力与快攻节奏是看点，体育在线直播中可观察替补轮换带来的节奏变化，体验在线看的乐趣。</p>
+            <div class="meta"><span>18:20 开赛</span><span>新人观察</span></div>
+          </div>
+        </article>
+      </div>
+      <p id="noResult" style="display:none;color:var(--ink-2);margin-top:1.2rem">没有找到匹配的赛事，试试“足球”“篮球”“网球”或“综合”等关键词。</p>
+    </div>
+  </section>
+
+  <section class="band" id="features" aria-labelledby="featuresTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="eyebrow">WHY 883</div>
+        <h2 id="featuresTitle">为什么选择883直播在线看体育赛事</h2>
+        <p>体育在线直播的核心体验在于清晰、稳定与易用。883直播从画质、线路、终端和内容组织四个方向打磨，让在线看不再被复杂的操作打断。</p>
+      </div>
+      <div class="features">
+        <div class="feature">
+          <div class="ico" aria-hidden="true">🎯</div>
+          <h3>清晰画质</h3>
+          <p>主流赛事提供高清画面，细节呈现更完整，体育在线直播中的跑位与配合更容易被看清。</p>
+        </div>
+        <div class="feature">
+          <div class="ico" aria-hidden="true">📶</div>
+          <h3>稳定线路</h3>
+          <p>多线路备选，网络波动时可切换，减少在线看过程中的卡顿等待，观赛节奏更连贯。</p>
+        </div>
+        <div class="feature">
+          <div class="ico" aria-hidden="true">📱</div>
+          <h3>多端适配</h3>
+          <p>手机、平板与电脑均可访问，页面自适应屏幕尺寸，随时进入体育在线直播现场。</p>
+        </div>
+        <div class="feature">
+          <div class="ico" aria-hidden="true">🗂️</div>
+          <h3>内容有序</h3>
+          <p>按项目与时间组织赛事信息，在线看之前先了解对阵与看点，选择更省心。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="guide" aria-labelledby="guideTitle">
+    <div class="wrap split">
+      <div>
+        <div class="section-head">
+          <div class="eyebrow">VIEWING GUIDE</div>
+          <h2 id="guideTitle">体育在线直播观看指南</h2>
+          <p>第一次使用883直播的观众，可以按照下面的步骤快速进入比赛。整个流程围绕“找到赛事—选择线路—安心在线看”展开，无需复杂设置。</p>
+        </div>
+        <ul class="checklist">
+          <li>在导航或搜索框输入项目名称，例如“篮球”，快速定位体育在线直播入口。</li>
+          <li>查看赛事卡片中的开赛时间与项目标签，确认想看的具体场次。</li>
+          <li>进入直播页后根据网络情况切换线路，优先选择延迟较低的通道。</li>
+          <li>移动端建议横屏观看，配合耳机获得更完整的现场氛围。</li>
+          <li>若画面短暂缓冲，先检查网络连接，再尝试刷新或更换线路。</li>
+        </ul>
+        <div class="toolbar">
+          <button class="act" id="likeBtn" aria-pressed="false"><span aria-hidden="true">👍</span> 点赞 <span id="likeCount">286</span></button>
+          <button class="act" id="favBtn" aria-pressed="false"><span aria-hidden="true">⭐</span> <span id="favText">收藏指南</span></button>
+          <button class="act" id="copyBtn"><span aria-hidden="true">🔗</span> 复制本页链接</button>
+          <button class="act" id="shareBtn"><span aria-hidden="true">📣</span> 分享提示</button>
+        </div>
+      </div>
+      <div>
+        <img src="https://images.unsplash.com/photo-1517649763962-0c623066013b?auto=format&fit=crop&w=900&q=70" alt="883直播体育在线直播观众使用设备观看比赛" loading="lazy" width="900" height="600">
+      </div>
+    </div>
+  </section>
+
+  <section class="band" id="schedule" aria-labelledby="scheduleTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="eyebrow">SCHEDULE</div>
+        <h2 id="scheduleTitle">近期赛事速览与看点解析</h2>
+        <p>下表整理近期值得关注的体育在线直播场次，包含项目、时间与简要看点。时间可能根据实际情况调整，在线看之前建议再次确认最新信息。</p>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <caption style="position:absolute;left:-9999px">883直播近期体育在线直播赛事速览</caption>
+          <thead>
+            <tr><th scope="col">项目</th><th scope="col">场次</th><th scope="col">开赛时间</th><th scope="col">直播看点</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>足球</td><td>城市足球联赛焦点战</td><td>19:35</td><td><span class="live-dot" aria-hidden="true"></span>中场控制与边路速度的对抗</td></tr>
+            <tr><td>篮球</td><td>职业篮球常规赛对决</td><td>20:00</td><td>末节关键球处理与篮板保护</td></tr>
+            <tr><td>网球</td><td>硬地网球巡回赛</td><td>16:30</td><td>发球局稳定性与底线相持</td></tr>
+            <tr><td>综合</td><td>田径达标赛</td><td>15:00</td><td>短跑起跑反应与中长跑配速</td></tr>
+            <tr><td>足球</td><td>杯赛淘汰轮次</td><td>21:00</td><td>防守组织与定位球战术</td></tr>
+            <tr><td>篮球</td><td>青年篮球邀请赛</td><td>18:20</td><td>年轻球员快攻与轮换节奏</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="toolbar">
+        <button class="act" id="reportBtn"><span aria-hidden="true">🛡️</span> 反馈赛事信息</button>
+        <button class="act" id="submitBtn"><span aria-hidden="true">✉️</span> 赛事投稿入口</button>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="storyTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="eyebrow">INSIGHT</div>
+        <h2 id="storyTitle">在线看体育直播的三种打开方式</h2>
+        <p>不同观众对体育在线直播的关注点并不相同：有人追比分，有人看战术，也有人只想感受现场氛围。883直播尝试用更细的内容组织方式，回应这些不同的观看需求。</p>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1574629810360-7efbbe195018?auto=format&fit=crop&w=800&q=70" alt="883直播体育在线直播战术板与比赛分析" loading="lazy" width="800" height="450">
+            <span class="tag">战术视角</span>
+          </figure>
+          <div class="body">
+            <h3>战术视角：看清阵型变化</h3>
+            <p>从后场出球到前场压迫，体育在线直播把整块场地收进屏幕。暂停、回看与清晰画质结合，观众可以更从容地观察阵型移动，理解教练在关键时段的调整思路。</p>
+            <div class="meta"><span>阅读约 3 分钟</span><span>足球 / 篮球</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1547347298-4074fc3086f0?auto=format&fit=crop&w=800&q=70" alt="883直播体育在线直播现场观众欢呼氛围" loading="lazy" width="800" height="450">
+            <span class="tag">现场氛围</span>
+          </figure>
+          <div class="body">
+            <h3>氛围视角：听见赛场的声音</h3>
+            <p>助威声、哨声与球鞋摩擦地面的声音，构成在线看比赛时的现场感。883直播在体育在线直播中尽量保留环境音，让屏幕前的观众也能感受到比赛的节奏与情绪。</p>
+            <div class="meta"><span>阅读约 3 分钟</span><span>综合</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1517927033932-b3d18e61fb3a?auto=format&fit=crop&w=800&q=70" alt="883直播体育在线直播运动员赛后数据统计" loading="lazy" width="800" height="450">
+            <span class="tag">数据视角</span>
+          </figure>
+          <div class="body">
+            <h3>数据视角：用数字复盘比赛</h3>
+            <p>控球率、命中率、跑动距离等数据，为在线看提供另一条线索。把数据与画面结合，更容易发现比分之外的细节，也方便在赛后与朋友交流观点。</p>
+            <div class="meta"><span>阅读约 4 分钟</span><span>网球 / 篮球</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="eyebrow">FAQ</div>
+        <h2 id="faqTitle">常见问题</h2>
+        <p>关于体育在线直播与在线看，观众问得较多的几个问题整理如下，点击标题即可展开查看。</p>
+      </div>
+      <div class="faq">
+        <details class="faq-item">
+          <summary style="list-style:none;display:flex;justify-content:space-between;gap:1rem;padding:.95rem 1.1rem;font-weight:700;cursor:pointer">883直播支持哪些项目？<span class="icon" aria-hidden="true">＋</span></summary>
+          <div class="ans">目前以足球、篮球、网球等主流项目为主，同时覆盖部分综合体育内容。页面上方标签可以帮助你快速筛选，体育在线直播的入口会随赛程更新。</div>
+        </details>
+        <details class="faq-item">
+          <summary style="list-style:none;display:flex;justify-content:space-between;gap:1rem;padding:.95rem 1.1rem;font-weight:700;cursor:pointer">在线看需要安装额外软件吗？<span class="icon" aria-hidden="true">＋</span></summary>
+          <div class="ans">通过浏览器即可访问，无需额外安装。手机端建议使用较新版本的浏览器，横屏观看时画面更舒展，在线看体验也更接近大屏。</div>
+        </details>
+        <details class="faq-item">
+          <summary style="list-style:none;display:flex;justify-content:space-between;gap:1rem;padding:.95rem 1.1rem;font-weight:700;cursor:pointer">画面卡顿可以怎么处理？<span class="icon" aria-hidden="true">＋</span></summary>
+          <div class="ans">先确认网络连接是否稳定，其次尝试切换直播线路或刷新页面。体育在线直播对带宽有一定要求，建议在网络空闲时段观看，减少后台程序占用。</div>
+        </details>
+        <details class="faq-item">
+          <summary style="list-style:none;display:flex;justify-content:space-between;gap:1rem;padding:.95rem 1.1rem;font-weight:700;cursor:pointer">赛程时间会变化吗？<span class="icon" aria-hidden="true">＋</span></summary>
+          <div class="ans">赛事时间可能因天气、场地或组织安排调整。页面的赛程速览为参考信息，建议在开赛前再次查看，以免错过想看的体育在线直播场次。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <div class="logo" style="color:#fff"><span class="dot" aria-hidden="true"></span>883直播</div>
+        <p style="margin-top:.7rem;font-size:.9rem;color:#a9c2d8;max-width:26em">883直播体育在线直播在线看，聚合多项目赛事信息，提供清晰稳定的在线看体验，让体育直播更容易被找到。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#hot">热门赛事</a></li>
+          <li><a href="#features">直播优势</a></li>
+          <li><a href="#guide">观看指南</a></li>
+          <li><a href="#schedule">赛程速览</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>项目入口</h3>
+        <ul>
+          <li><a href="#hot">足球体育在线直播</a></li>
+          <li><a href="#hot">篮球体育在线直播</a></li>
+          <li><a href="#hot">网球在线看</a></li>
+          <li><a href="#hot">综合赛事在线看</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>观看提示</h3>
+        <ul>
+          <li>移动端优先，横屏体验更佳</li>
+          <li>网络波动时可切换线路</li>
+          <li>赛程时间以页面更新为准</li>
+          <li>反馈问题可点击赛程区按钮</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 883直播 · 体育在线直播在线看</span>
+      <span>页面内容为品牌信息与服务介绍，赛程信息仅供参考。</span>
+    </div>
+  </div>
+</footer>
+
+<div id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">提示</h3>
+    <p id="modalText"></p>
+    <button class="close-modal" id="closeModal">我知道了</button>
+  </div>
+</div>
+
+<button id="backtop" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  "use strict";
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  // 移动端导航折叠
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 收起' : '☰ 菜单';
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      if(window.innerWidth <= 768){
+        mainNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+        navToggle.textContent = '☰ 菜单';
+      }
+    });
+  });
+
+  // 标签筛选 + 搜索过滤
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var noResult = document.getElementById('noResult');
+  var searchInput = document.getElementById('searchInput');
+  var activeFilter = 'all';
+
+  function applyFilters(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tag = card.getAttribute('data-tag') || '';
+      var text = card.textContent.toLowerCase();
+      var tagOk = (activeFilter === 'all') || (tag === activeFilter);
+      var kwOk = !kw || text.indexOf(kw) !== -1;
+      var show = tagOk && kwOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    noResult.style.display = visible ? 'none' : 'block';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      activeFilter = chip.getAttribute('data-filter');
+      applyFilters();
+      showToast('已筛选：' + (activeFilter === 'all' ? '全部赛事' : activeFilter));
+    });
+  });
+
+  document.getElementById('searchForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    applyFilters();
+    var kw = searchInput.value.trim();
+    if(kw){ showToast('已按“' + kw + '”筛选赛事'); }
+    else { showToast('已显示全部赛事'); }
+  });
+  searchInput.addEventListener('input', applyFilters);
+
+  // 点赞
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  var baseLikes = 286;
+  likeBtn.addEventListener('click', function(){
+    var on = likeBtn.getAttribute('aria-pressed') === 'true';
+    likeBtn.setAttribute('aria-pressed', on ? 'false' : 'true');
+    likeCount.textContent = on ? baseLikes : baseLikes + 1;
+    showToast(on ? '已取消点赞' : '感谢点赞，祝你观赛愉快');
+  });
+
+  // 收藏
+  var favBtn = document.getElementById('favBtn');
+  var favText = document.getElementById('favText');
+  favBtn.addEventListener('click', function(){
+    var on = favBtn.getAttribute('aria-pressed') === 'true';
+    favBtn.setAttribute('aria-pressed', on ? 'false' : 'true');
+    favText.textContent = on ? '收藏指南' : '已收藏指南';
+    showToast(on ? '已取消收藏' : '观看指南已加入收藏');
+  });
+
+  // 复制链接
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    function fallback(){
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try { document.execCommand('copy'); showToast('链接已复制到剪贴板'); }
+      catch(err){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制到剪贴板');
+      }).catch(fallback);
+    } else { fallback(); }
+  });
+
+  // 分享提示
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    showToast('可复制本页链接，分享给一起在线看球的朋友');
+  });
+
+  // 弹窗
+  var modalMask = document.getElementById('modalMask');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalText = document.getElementById('modalText');
+  function openModal(title, text){
+    modalTitle.textContent = title;
+    modalText.textContent = text;
+    modalMask.classList.add('open');
+    document.getElementById('closeModal').focus();
+  }
+  function closeModal(){
+    modalMask.classList.remove('open');
+  }
+  document.getElementById('closeModal').addEventListener('click', closeModal);
+  modalMask.addEventListener('click', function(e){
+    if(e.target === modalMask) closeModal();
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && modalMask.classList.contains('open')) closeModal();
+  });
+
+  document.getElementById('reportBtn').addEventListener('click', function(){
+    openModal('反馈赛事信息', '已收到你的反馈入口请求。赛事时间或对阵如有调整，可在赛程更新后重新查看，感谢你帮助完善体育在线直播信息。');
+  });
+  document.getElementById('submitBtn').addEventListener('click', function(){
+    openModal('赛事投稿入口', '欢迎提供赛事线索与观赛看点。投稿内容会经过整理，用于补充体育在线直播的相关介绍，具体采用以页面更新为准。');
+  });
+
+  // FAQ 手风琴（保持单项展开）
+  var details = Array.prototype.slice.call(document.querySelectorAll('.faq-item'));
+  details.forEach(function(d){
+    d.addEventListener('toggle', function(){
+      if(d.open){
+        details.forEach(function(o){ if(o !== d) o.open = false; });
+      }
+    });
+  });
+
+  // 回到顶部
+  var backtop = document.getElementById('backtop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480) backtop.classList.add('show');
+    else backtop.classList.remove('show');
+  });
+  backtop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "name": "883直播",
+      "alternateName": "883直播体育在线直播",
+      "description": "883直播体育在线直播在线看，聚合足球、篮球、网球等热门赛事，提供高清稳定的在线看体验。",
+      "inLanguage": "zh-CN",
+      "publisher": {
+        "@type": "Organization",
+        "name": "883直播"
+      }
+    },
+    {
+      "@type": "SportsOrganization",
+      "name": "883直播",
+      "description": "体育在线直播服务品牌，覆盖足球、篮球、网球等项目的在线看场景。",
+      "sport": ["足球", "篮球", "网球", "综合体育"]
+    }
+  ]
+}
+</script>
+</body>
+</html>
